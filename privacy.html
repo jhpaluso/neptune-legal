@@ -35,7 +35,7 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
     </nav>
     <article class="card">
 <h1>Privacy Policy</h1>
-<p class="meta">Neptune - Fitness &amp; Nutrition. Effective December 28, 2026.</p>
+<p class="meta">Neptune - Fitness &amp; Nutrition. Effective December 31, 2026.</p>
 <p>This Privacy Policy explains how the independent developer of Neptune - Fitness &amp; Nutrition ("we", "us" or "our") collects, uses, shares and protects your information when you use Neptune - Fitness &amp; Nutrition, its watch apps and widgets, and the services behind them (the "Service"). It is part of our Terms of Service.</p>
 <p><strong>The short version:</strong> we collect what you log and what you allow the App to read from Apple Health or Health Connect, so the App can show it to you, back it up and share it with the people you choose. We do not sell your data, we do not show ads, we do not use your health data for advertising or marketing, and the App contains no analytics or advertising trackers.</p>
 <h2>1. Information We Collect</h2>
@@ -54,7 +54,8 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
 <ul>
 <li><strong>Apple Health or Health Connect:</strong> the data types you allow, such as steps, active and resting energy, workouts, heart rate, sleep, weight, body measurements and other health metrics. You choose which types the App can read and write in your phone's settings, and you can change that at any time. If you allow it, the App also writes what you log in the App to Health: workouts, sleep, water, weight and other body measurements, and the nutrition of the foods you log.</li>
 <li><strong>Watch apps and sensors:</strong> while a workout is running, a paired Apple Watch, Wear OS watch or Bluetooth heart rate sensor sends the App live heart rate, energy, distance and steps. The App keeps the name and id of the sensor you chose on your phone only.</li>
-<li><strong>Camera and photos:</strong> only when you choose to take or pick a photo, scan a barcode or scan a nutrition label. Label scanning reads the text on your phone and does not send the image anywhere. Photos are re-encoded before upload, which removes camera metadata such as location.</li>
+<li><strong>Camera and photos:</strong> only when you choose to take or pick a photo, scan a barcode, scan a nutrition label or scan a meal. Label scanning reads the text on your phone and does not send the image anywhere. A meal scan sends the photo to Anthropic, as described in Section 3, and we do not keep it. Photos are re-encoded before upload, which removes camera metadata such as location.</li>
+<li><strong>Meal scan counts:</strong> if you scan meals, how many scans you made each day and how many of the foods found you logged or changed. We keep no photo, food name or amount from a scan.</li>
 <li><strong>Device information:</strong> your device model, operating system and app version, a push notification token, and settings such as your display preferences. We do not collect your precise location. (Older Android versions require a location permission to scan for Bluetooth sensors; the App does not use it to find your location.)</li>
 </ul>
 <p><strong>Information from others</strong></p>
@@ -71,6 +72,7 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
 <li>back up and sync your data between your devices;</li>
 <li>share your data with the people you choose, such as your trainer;</li>
 <li>send the notifications you have turned on;</li>
+<li>see how often meal scans need fixing, from the daily counts only, so we can make them more accurate;</li>
 <li>keep the Service and your account secure, prevent abuse and enforce our Terms, which includes reviewing reports about people and automatically checking messages, group chat names, announcements, notes (private and workout notes too), comments, appointments, and the names of people and organizations against a list of abusive terms (text that matches is refused and not saved, or saved with those words replaced by asterisks; the matched words can appear in our server logs for a short time);</li>
 <li>answer your questions and fix the problems you report; and</li>
 <li>comply with the law.</li>
@@ -96,6 +98,7 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
 <li><strong>Google (Firebase Cloud Messaging) and Apple (Push Notification service):</strong> deliver push notifications, including a short preview of a chat message if you have previews on.</li>
 <li><strong>Google (Firebase Crashlytics):</strong> receives crash reports (Section 6).</li>
 <li><strong>fatsecret:</strong> receives the text you search for, barcodes you scan and the ids of foods and recipes you open, with no account details. Pictures of foods and recipes load directly from fatsecret's servers, which see your device's IP address.</li>
+<li><strong>Anthropic:</strong> when you scan a meal, receives the photo (with camera metadata removed) and nothing else, no account details, so that its AI model, Claude, can name the foods and estimate the amounts. Anthropic does not use it to train AI models and deletes it within 30 days. The App asks before your first scan, and you check every food before anything is logged.</li>
 <li><strong>Apple and Google sign-in:</strong> when you choose to use them.</li>
 <li><strong>Apple (App Store) and Google (Google Play):</strong> asked for your age range (Section 1). We send them nothing about you.</li>
 </ul>
@@ -110,7 +113,7 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
 <li><strong>Sources:</strong> you, your devices and Apple Health or Health Connect, your trainer (for changes they make), and fatsecret (for food data you choose).</li>
 <li><strong>Purposes:</strong> only those in Section 2, and only those needed to provide the Service you asked for.</li>
 <li><strong>Sharing:</strong> only with the people and service providers in Section 3. We do not sell consumer health data.</li>
-<li><strong>Consent:</strong> we ask for your consent to collect and use your health data when you create your account, and separately before any of it is shared with a trainer. You can withdraw consent at any time (Section 7), which may stop parts of the Service from working.</li>
+<li><strong>Consent:</strong> we ask for your consent to collect and use your health data when you create your account, separately before any of it is shared with a trainer, and before your first meal scan sends a photo to Anthropic. You can withdraw consent at any time (Section 7), which may stop parts of the Service from working.</li>
 <li><strong>Your rights:</strong> see Section 7, including the right to see a list of every third party and service provider we have shared your health data with. We do not geofence health care facilities.</li>
 </ul>
 <h2>5. How Long We Keep Information</h2>
@@ -125,6 +128,7 @@ footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; text-align: 
 <li><strong>A parent's approval</strong> is kept as long as the coaching it is for. A request nobody answers is deleted after <strong>30 days</strong>, and one that was turned down or has ended after <strong>90 days</strong>. All of them are deleted once you are 18 or your account is deleted. The scrambled code of an address whose owner said they are not the parent is kept.</li>
 <li><strong>Blocks</strong> are kept until you unblock the person or either account is deleted. A suspension is kept until we lift it or the account is deleted.</li>
 <li><strong>Past trainer connections:</strong> who you were connected with is kept for <strong>90 days</strong> after a trainer link ends, so that you can still report or block each other.</li>
+<li><strong>Meal scan counts</strong> are kept for <strong>90 days</strong>. Meal scan photos are not kept by us; Anthropic deletes them within <strong>30 days</strong>.</li>
 <li><strong>Organization announcements</strong> are kept on our servers for <strong>90 days</strong> after they are sent. The copy in a client's notifications stays until they delete it.</li>
 <li><strong>Share links</strong> expire <strong>365 days</strong> after the item was last shared.</li>
 <li><strong>Push notification tokens</strong> are removed when you sign out, and unused ones after 90 days.</li>
